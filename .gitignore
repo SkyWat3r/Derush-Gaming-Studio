@@ -27,3 +27,21 @@ BUG_AUDIO/
 *.prproj
 *.png
 *.jpg
+
+# Sorties de montage, y compris dans un dossier choisi par l'utilisateur.
+_cache/
+medias_audio/
+*.[xX][mM][lL]
+!/premiere_panel/CSXS/manifest.xml
+*.jsx
+!/premiere_panel/host.jsx
+*.csv
+*.json
+memoire_narrative.txt
+*.m4a
+*.aac
+*.flac
+*.avi
+*.webm
+*.mxf
+*.zip
